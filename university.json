@@ -1,0 +1,30 @@
+{
+  "universityName": "University of Birmingham",
+  "universityType": null,
+  "universityWebsite": "https://www.birmingham.ac.uk",
+  "universityInfo": "The University of Birmingham is a global university with a campus in Dubai International Academic City. The Dubai campus provides undergraduate and postgraduate education in a range of subjects and is housed in a purpose-built campus. The university states that the Dubai campus is home to up to 3,000 students and combines research-informed education with industry engagement.",
+  "countryName": "United Arab Emirates",
+  "stateName": null,
+  "cityName": "Dubai",
+  "addressLine1": "Dubai International Academic City, PO Box 341799",
+  "qsRanking": 68,
+  "theRanking": null,
+  "usRanking": null,
+  "courseLevel": [
+    "Bachelors",
+    "Masters",
+    "PhD"
+  ],
+  "OpenIntakesYears": [
+    "2026"
+  ],
+  "OpenIntakesMonths": [
+    "September"
+  ],
+  "TotalEstimatedPerYearText": null,
+  "applicationFeeWaived": null,
+  "logoImage": null,
+  "bannerImage": null,
+  "sourceUrl": "https://www.birmingham.ac.uk/dubai/about",
+  "lastVerifiedDate": "2026-08-18"
+}
